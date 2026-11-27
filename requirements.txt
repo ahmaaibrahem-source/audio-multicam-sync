@@ -1,0 +1,2 @@
+numpy
+scipy  # only needed for test_engine.py
